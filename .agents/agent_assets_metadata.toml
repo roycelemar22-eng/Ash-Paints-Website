@@ -1,0 +1,44 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "ocwI_Yu9kwROtJoNM0yhG"
+uri = "file://artifacts/ash-paints/public/hero-bg.png"
+type = "image"
+title = "Hero background painting exterior"
+
+[[generated]]
+id = "vP0FwUc3XWv1ZQz00ZPL1"
+uri = "file://artifacts/ash-paints/public/interior-painting.png"
+type = "image"
+title = "Interior painting walls"
+
+[[generated]]
+id = "I5UteDC81m-dGSsVEQjz_"
+uri = "file://artifacts/ash-paints/public/exterior-painting.png"
+type = "image"
+title = "Exterior painting house"
+
+[[generated]]
+id = "KaVEbvjIVmLBY7qwupYC9"
+uri = "file://artifacts/ash-paints/public/specialty-coatings.png"
+type = "image"
+title = "Garage floor epoxy"
+
+[[generated]]
+id = "h5WDaYT7Gd5CPbs8crnHh"
+uri = "file://artifacts/ash-paints/public/gallery-exterior.png"
+type = "image"
+title = "Exterior refresh finished"
+
+[[generated]]
+id = "Nf8tdyBa3HMrl4FoDxLRS"
+uri = "file://artifacts/ash-paints/public/gallery-trailer.png"
+type = "image"
+title = "Trailer floor coated"
+
+[[generated]]
+id = "l94O714QUtQrETXq_TgoF"
+uri = "file://artifacts/ash-paints/public/process-prep.png"
+type = "image"
+title = "Prepping interior walls"
